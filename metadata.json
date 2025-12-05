@@ -1,0 +1,5 @@
+{
+  "name": "GenAI RAG POC [Interview Prep]",
+  "description": "A comprehensive Proof of Concept application for GenAI Engineering. Features: 1) Interactive RAG Simulator, 2) Nexus Employee Platform with Multimodal Knowledge Base, 3) Vibe Coding AI Engine specs, and 4) A library of 100+ Coding Challenges with AI solutions.",
+  "requestFramePermissions": []
+}
